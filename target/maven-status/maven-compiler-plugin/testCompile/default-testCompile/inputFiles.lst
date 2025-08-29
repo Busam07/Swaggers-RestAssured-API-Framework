@@ -1,0 +1,16 @@
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\base\BaseTest.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\config\ConfigManager.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\endpoints\PetEndpoints.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\endpoints\StoreEndpoints.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\endpoints\UserEndpoints.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\models\Order.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\models\Pet.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\models\User.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\tests\PetTests.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\tests\StoreTests.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\tests\UserTests.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\utils\DataProviderUtil.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\utils\JsonUtil.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\utils\LoggerUtil.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\utils\RetryAnalyzer.java
+C:\workspace\java2024\Swaggwers_pet_store\src\test\java\utils\RetryListener.java
